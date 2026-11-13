@@ -181,12 +181,27 @@ document.querySelectorAll('.current-year').forEach((element) => {
    *
    * A standalone GitHub Pages site cannot send email by itself.
    */
-  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbx_lr73FTrLOPkwvwB4dFfGmsDIRZ0Aq04xXOjQoGlxp9gvCAE-kRr9sXrSDCMWn2_F/exec';
+  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxX4Xn9JtTZb_Fur8LC-pcVCU7JmxHCjpJeTsPiPDoMK9fWL_vrKnqbxgdBgSix-SX1xQ/exec';
 
   // Choose the category automatically when arriving from an inquiry link.
-  const preselectedType = new URLSearchParams(window.location.search).get('type');
-  if (preselectedType === 'odm') category.value = 'ODM・OEM';
-  if (preselectedType === 'rental') category.value = 'レンタルスペース';
+  
+  const preselectedType = new URLSearchParams(
+    window.location.search
+  ).get('type');
+
+  const inquiryTypes = {
+    odm: 'ODM・OEM',
+    design: 'デザイン・パターン',
+    photo: '商品撮影',
+    pr: 'PR・広告運用',
+    web: 'EC・Web制作',
+    brand: 'ブランド運営の受託',
+    rental: 'レンタルスペース'
+  };
+
+  if (inquiryTypes[preselectedType]) {
+    category.value = inquiryTypes[preselectedType];
+  }
 
   function updateCategoryFields() {
     rentalDateRow.hidden = category.value !== 'レンタルスペース';
@@ -264,4 +279,68 @@ document.querySelectorAll('.current-year').forEach((element) => {
       submitButton.innerHTML = '送信する <span aria-hidden="true">↗</span>';
     }
   });
+})();
+
+/* =========================================
+   OUR TEAM - POPUP INTERACTION
+   PC：ホバーで開く
+   スマホ：タップで開く
+========================================= */
+
+(function initTeamDetails() {
+  const fields = document.querySelectorAll('.team-field');
+
+  const canHover = window.matchMedia(
+    '(hover: hover) and (pointer: fine)'
+  );
+
+  // すべてのポップアップを閉じる
+  function closeAll(except = null) {
+    fields.forEach((field) => {
+      if (field !== except) {
+        field.open = false;
+      }
+    });
+  }
+
+  fields.forEach((field) => {
+
+    // PC：カーソルを合わせる
+    field.addEventListener('mouseenter', () => {
+      if (!canHover.matches) return;
+
+      closeAll(field);
+      field.open = true;
+    });
+
+    // PC：カーソルが離れたら閉じる
+    field.addEventListener('mouseleave', () => {
+      if (canHover.matches) {
+        field.open = false;
+      }
+    });
+
+    // タップ・クリック：ほかの項目を閉じる
+    field.addEventListener('toggle', () => {
+      if (field.open) {
+        closeAll(field);
+      }
+    });
+
+  });
+
+  // リスト外をクリックしたら閉じる
+  document.addEventListener('click', (event) => {
+    if (!event.target.closest('.team-field')) {
+      closeAll();
+    }
+  });
+
+  // Escapeキーで閉じる
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      closeAll();
+    }
+  });
+
 })();
