@@ -3308,3 +3308,49 @@ a.image-zoom:hover img, .service-card:hover .image-zoom img {
     transition: none;
   }
 }
+/* DAYS | Services refresh 2026-11 */
+.days-services{background:var(--paper2,#ebe6dc);padding:110px 0 125px;}
+.days-services-heading{display:flex;justify-content:space-between;align-items:end;gap:32px;padding-bottom:50px;border-bottom:1px solid #c9c0b4;}
+.days-services-heading h2{font:400 clamp(32px,4vw,60px)/1.5 var(--jpserif,serif);margin:18px 0 0;}
+.days-services-heading>p,.days-group-desc{color:var(--muted,#777067);font-size:13px;line-height:2;margin:0;}
+.days-service-group{padding-top:58px;}
+.days-service-group .eyebrow,.days-services-heading .eyebrow,.days-brand-strip .eyebrow{color:var(--brown,#765d48);}
+.days-group-title{font:400 clamp(25px,3vw,42px)/1.6 var(--jpserif,serif);margin:10px 0 9px;}
+.days-work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 25px;margin-top:30px;}
+.days-work-card{display:block;min-width:0;text-decoration:none;color:inherit;}
+.days-work-image{aspect-ratio:4/3;position:relative;overflow:hidden;background:#e0dbd1;}
+.days-work-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.days-work-card:hover .days-work-image img{transform:scale(1.035);}
+.days-work-image.days-contained img{object-fit:contain;background:#f6f4ee;}
+.days-work-image.days-paired{display:grid;grid-template-columns:1fr 1fr;gap:3px;}
+.days-work-image.days-paired img{min-width:0;object-fit:cover;}
+.days-image-note{position:absolute;right:0;bottom:0;padding:4px 9px;background:#f3f0e9ed;font-size:10px;}
+.days-work-meta{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #c5bbad;margin-top:15px;padding-top:8px;color:var(--muted,#777067);font-size:10px;letter-spacing:.1em;}
+.days-work-meta span:last-child{font-size:18px;color:var(--ink,#24201c);}
+.days-work-card h3{font:400 clamp(21px,2vw,30px)/1.5 var(--jpserif,serif);margin:8px 0;}
+.days-work-card p{font-size:12px;line-height:2.05;margin:0;color:var(--muted,#777067);}
+.days-service-note{margin-top:32px;padding:24px 28px;background:#f8f6ef;border-left:3px solid #8c7661;}
+.days-service-note strong{font-weight:500;font-size:16px;}.days-service-note p{font-size:13px;margin:5px 0 0;color:var(--muted,#777067);}
+.days-specialists{margin-top:55px;border-top:1px solid #c9c0b4;}
+.days-brand-strip{display:flex;align-items:center;justify-content:space-between;gap:40px;margin-top:65px;padding:35px 40px;background:#e5eae2;}
+.days-brand-strip h3{font:400 clamp(22px,3vw,34px)/1.5 var(--jpserif,serif);margin:9px 0;}
+.days-brand-strip p:not(.eyebrow){font-size:13px;max-width:650px;margin:0;line-height:2;color:var(--muted,#777067);}
+.days-brand-strip .outline-link{flex-shrink:0;}
+@media(max-width:900px){.days-services{padding:75px 0;}.days-work-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.days-services-heading,.days-brand-strip{display:block;}.days-services-heading>p{margin-top:20px;}.days-brand-strip .outline-link{margin-top:20px;}}
+@media(max-width:620px){.days-work-grid{grid-template-columns:1fr;gap:36px;}.days-services{padding:65px 0;}.days-service-group{padding-top:42px;}.days-specialists{margin-top:40px;}.days-brand-strip{padding:25px;margin-top:45px;}.days-service-note{padding:20px;}}
+@media(prefers-reduced-motion:reduce){.days-work-image img{transition:none;}}
+
+/* RENTAL SPACE | HOME内の独立した紹介 */
+.days-rental-service{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:clamp(25px,4vw,60px);margin-top:65px;padding-top:55px;border-top:1px solid #c9c0b4;}
+.days-rental-image{display:block;overflow:hidden;aspect-ratio:16/10;background:#e0dbd1;}
+.days-rental-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.days-rental-image:hover img{transform:scale(1.035);}
+.days-rental-copy{min-width:0;}
+.days-rental-copy .eyebrow{color:var(--brown,#765d48);}
+.days-rental-copy h3{font:400 clamp(25px,3vw,40px)/1.6 var(--jpserif,serif);margin:12px 0 16px;}
+.days-rental-copy p:not(.eyebrow){font-size:13px;line-height:2;color:var(--muted,#777067);margin:0 0 16px;}
+.days-rental-copy .days-rental-facts{padding:12px 0;border-top:1px solid #c9c0b4;border-bottom:1px solid #c9c0b4;}
+.days-rental-links{display:flex;flex-wrap:wrap;align-items:flex-start;gap:12px 22px;margin-top:20px;}
+@media(max-width:900px){.days-rental-service{grid-template-columns:1fr;gap:25px;margin-top:50px;padding-top:40px;}}
+@media(max-width:620px){.days-rental-service{margin-top:42px;padding-top:32px;}.days-rental-links{flex-direction:column;align-items:flex-start;}}
+@media(prefers-reduced-motion:reduce){.days-rental-image img{transition:none;}}

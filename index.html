@@ -5,11 +5,11 @@
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
   <meta content="telephone=no" name="format-detection"/>
   <title>
-    株式会社デイズ｜アパレルODM・OEM・デザイン・PR・Web制作｜東京・千駄ヶ谷
+    株式会社デイズ｜アパレルODM・OEM・デザイン・PR・Web制作・VMD｜東京・千駄ヶ谷
   </title>
   <meta
     name="description"
-    content="服にまつわる、あれこれを。東京・千駄ヶ谷の株式会社デイズ。アパレルODM・OEMから単発デザイン、パターン、商品撮影、PR・SNS、Meta広告運用、EC・Web制作、ブランド運営の受託まで。小口・スポットのご相談も承ります。"
+    content="服をつくる。それだけじゃない。。東京・千駄ヶ谷の株式会社デイズ。アパレルODM・OEMから単発デザイン、パターン、商品撮影、PR・SNS、Meta広告運用、EC・Web制作、VMD、ブランド運営の受託まで。小口・スポットのご相談も承ります。"
   />
   <link
     rel="canonical"
@@ -18,19 +18,19 @@
   <meta property="og:type" content="website"/>
   <meta
     property="og:title"
-    content="服にまつわる、あれこれを。｜株式会社デイズ"
+    content="服をつくる。それだけじゃない。｜株式会社デイズ"
   />
   <meta
     property="og:description"
-    content="東京・千駄ヶ谷の小さなアパレルなんでも屋。ODM・OEM、デザイン、パターン、商品撮影、PR・広告運用、EC・Web制作、ブランド運営の受託まで。"
+    content="東京・千駄ヶ谷の小さなアパレルなんでも屋。ODM・OEM、デザイン、パターン、商品撮影、PR・広告運用、EC・Web制作、VMD、ブランド運営の受託まで。"
   />
   <meta content="https://days-co-ltd.net/" property="og:url"/>
-  <meta content="https://days-co-ltd.net/assets/hero-work.webp" property="og:image"/>
+  <meta content="https://days-co-ltd.net/assets/days-home-hero-1120.png" property="og:image"/>
   <meta content="summary_large_image" name="twitter:card"/>
   <meta content="#f3f0e9" name="theme-color"/>
   <link href="assets/favicon.png" rel="icon" type="image/png"/>
-  <link href="css/site.css?v=3.0" rel="stylesheet"/>
-  <script defer="" src="js/site.js?v=3.0">
+  <link href="css/site.css?v=3.4" rel="stylesheet"/>
+  <script defer="" src="js/site.js?v=3.3">
   </script>
   <script type="application/ld+json">
    {
@@ -59,6 +59,31 @@
   gtag('js',new Date());
   gtag('config','G-LNLKGRNQJP');
   </script>
+  <!-- HOME専用の調整：既存 site.css はそのまま使用 -->
+  <style>
+    .home-hero .hero-copy h1 {
+      font-size: clamp(28px, 3.6vw, 56px);
+      line-height: 1.5;
+      letter-spacing: .025em;
+      white-space: nowrap;
+    }
+    /* 縦長の建物外観を切り取らずに表示する */
+    .home-hero .hero-visual {
+      width: min(100%, 480px);
+      height: auto;
+      aspect-ratio: 894 / 1130;
+      justify-self: center;
+      align-self: center;
+    }
+    .home-hero .hero-visual > img { object-fit: contain; object-position: center; }
+    .home-hero .hero-lead { max-width: 540px; }
+    .days-work-image.days-contained img { object-fit: contain; }
+    .days-rental-links .outline-link { min-width: 0; }
+    @media (max-width: 620px) {
+      .home-hero .hero-copy h1 { font-size: clamp(32px, 9vw, 52px); }
+      .home-hero .hero-visual { width: min(100%, 420px); }
+    }
+  </style>
  </head>
  <body>
   <header class="site-header" id="top">
@@ -127,16 +152,14 @@
       </div>
 
       <h1>
-        服にまつわる、<br>
-        あれこれを。
+        服をつくる。<br>
+        それだけじゃない。
       </h1>
 
       <p class="hero-lead">
-        東京・千駄ヶ谷の小さなアパレルなんでも屋。<br>
-        デザイン、パターン、ODM・OEM、商品撮影、PR、
-        EC・Web制作、広告運用。<br>
-        ブランド運営の受託まで、
-        必要なところからご相談ください。
+        東京・千駄ヶ谷の小さなアパレルチーム。<br>
+        企画・生産、撮影、PR・広告、EC・Web制作、VMD。<br>
+        ブランド運営まで、必要なところからご相談ください。
       </p>
 
       <a href="#services" class="round-arrow-link">
@@ -147,19 +170,9 @@
     </div>
 
     <div class="hero-visual">
-     <img alt="素材と服づくりの制作風景" fetchpriority="high" height="1012" src="assets/hero-work.webp" width="1800"/>
-     <div class="hero-image-note">
-      CREATIVE PARTNER
-      <br/>
-      SENDAGAYA, TOKYO
-     </div>
+     <img alt="株式会社デイズが入居する千駄ヶ谷のK&Kビル外観" fetchpriority="high" height="1130" src="assets/days-home-hero-1120.png" width="894"/>
     </div>
     <div class="hero-index">
-     <span>
-      01 / 03
-     </span>
-     <span class="hero-line">
-     </span>
      <span>
       EST. 2009
      </span>
@@ -176,13 +189,9 @@
 
       <div class="side-label">
         ABOUT DAYS
-        <span>— 01</span>
       </div>
 
       <div class="statement-body reveal">
-        <p class="statement-kicker">
-          ABOUT DAYS
-        </p>
 
         <h2>
           小さなチームで、<br>
@@ -194,7 +203,7 @@
           服づくりに関わるさまざまな仕事を手がけています。
           <br><br>
           デザイン、パターン、生産管理、商品撮影、
-          PR、広告運用、EC・Web制作まで。
+          PR、広告運用、EC・Web制作、VMDまで。
           それぞれの専門性を持つ少数精鋭のチームです。
           <br><br>
           ODM・OEMはもちろん、
@@ -205,440 +214,93 @@
       </div>
     </div>
   </section>
-   <!-- SECTION: service-section -->
-   
-<!-- =========================================
-    SERVICES
-    デイズにできること
-  ========================================= -->
-  <section class="service-section" id="services">
-    <div class="wrap">
-
-      <!-- セクション見出し -->
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">WHAT WE DO / 02</p>
-
-          <h2 class="display-title">
-            What We Do<span class="display-dot">.</span>
-          </h2>
-        </div>
-
-        <p class="section-desc">
-          ODM・OEMから、小口・単発のご依頼まで。<br>
-          服づくりに関わるさまざまな仕事を承ります。
-        </p>
-      </div>
-
-      <!-- サービス一覧 -->
-      <div class="service-grid">
-
-        <!-- 01：ODM・OEM -->
-        <a class="service-card reveal"
-          href="contact.html?type=odm#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/work-oem.webp"
-              alt="アパレル製品の企画・生産"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>01 / ODM & OEM</span>
-            <span>↗</span>
-          </div>
-
-          <h3>ODM・OEM</h3>
-          <p>
-            企画・素材選定・サンプル制作から生産まで。
-            仕様や数量に応じてご相談いただけます。
-          </p>
-        </a>
-        
-        <!-- 02：デザイン・パターン -->
-        <a class="service-card reveal"
-          href="contact.html?type=design#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/work-odm.webp"
-              alt="アパレルのデザイン・パターン制作"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>02 / DESIGN & PATTERN</span>
-            <span>↗</span>
-          </div>
-
-          <h3>デザイン・パターン</h3>
-          <p>
-            デザイン画の制作からパターン作成・修正まで。
-            アイテム単位のご依頼にも対応します。
-          </p>
-        </a>
-
-        <!-- 03：商品撮影 -->
-        <a class="service-card reveal"
-          href="contact.html?type=photo#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/hero-work.webp"
-              alt="アパレル商品のビジュアル制作"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>03 / PHOTOGRAPHY</span>
-            <span>↗</span>
-          </div>
-
-          <h3>商品撮影</h3>
-          <p>
-            プロカメラマンによる商品撮影。
-            EC・SNS・ブランドビジュアルなど、
-            用途に合わせて制作します。
-          </p>
-        </a>
-
-
-        <!-- 04：PR・広告運用 -->
-        <a class="service-card reveal"
-          href="contact.html?type=pr#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/scarpetta-02.webp"
-              alt="ブランドのビジュアル・PR制作"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>04 / PR & MARKETING</span>
-            <span>↗</span>
-          </div>
-
-          <h3>PR・広告運用</h3>
-          <p>
-            SNS運用・コンテンツ制作から、
-            Meta広告を含む広告の構築・運用まで。
-          </p>
-        </a>
-
-        <!-- 05：EC・Web制作 -->
-        <a class="service-card reveal"
-          href="	contact.html?type=web#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/fabric.webp"
-              alt="ファッション・アパレル関連のWeb制作"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>05 / EC & WEB DESIGN</span>
-            <span>↗</span>
-          </div>
-
-          <h3>EC・Web制作</h3>
-          <p>
-            ECサイトの制作・更新、
-            ブランドサイトのデザイン・構築など。
-          </p>
-        </a>
-
-        <!-- 06：ブランド運営の受託 -->
-        <a class="service-card reveal"
-          href="contact.html?type=brand#inquiry-form">
-
-          <div class="service-image image-zoom">
-            <img
-              src="assets/scarpetta-04.webp"
-              alt="アパレルブランドの企画・運営"
-              loading="lazy"
-            >
-          </div>
-
-          <div class="service-meta">
-            <span>06 / BRAND MANAGEMENT</span>
-            <span>↗</span>
-          </div>
-
-          <h3>ブランド運営の受託</h3>
-          <p>
-            商品企画・EC・SNS・PRなど、
-            ブランド運営に関わる業務を
-            ご要望に応じてお引き受けします。
-          </p>
-        </a>
-
-      </div>
-
-      <!-- お問い合わせ導線 -->
-      <div class="service-cta">
-        <a class="outline-link"
-          href="contact.html#inquiry-form">
-          お仕事のご相談はこちら
-          <span>↗</span>
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- =========================================
-    OUR TEAM
-    少数精鋭チーム・専門領域紹介
-  ========================================= -->
-  <section class="team-section" id="team" aria-labelledby="team-heading">
-    <div class="wrap team-layout">
-
-      <!-- 左側：チーム紹介 -->
-      <div class="team-intro reveal">
-
-        <p class="eyebrow">
-          OUR TEAM / 03
-        </p>
-
-        <h2 id="team-heading">
-          少数精鋭で、<br>
-          幅広い仕事に応える。
-        </h2>
-
-        <p class="team-lead">
-          専門分野の異なるメンバーが、
-          ひとつのチームに。
-        </p>
-
-        <p>
-          デザイン、パターン、生産管理、商品撮影、
-          PR・Web制作・広告運用まで。
-          それぞれの専門性を活かし、
-          ご依頼の内容に合わせて仕事を進めています。
-        </p>
-
-        <a class="team-inquiry" href="contact.html#inquiry-form">
-          お仕事について相談する
-          <span aria-hidden="true">↗</span>
-        </a>
-
-      </div>
-
-      <!-- 右側：各担当者の専門性 -->
-      <div class="team-list reveal">
-
-        <p class="team-hint">
-          カーソルを合わせる、またはタップして詳細を見る
-        </p>
-
-        <!-- 01：デザイナー -->
-        <details class="team-field">
-          <summary>
-            <span class="team-number">01</span>
-            <span class="team-name">
-              デザイン
-              <small>FASHION DESIGN</small>
-            </span>
-            <span class="team-plus" aria-hidden="true">＋</span>
-          </summary>
-
-          <div class="team-detail">
-            <p>
-              複数のアパレルブランドでデザインを担当。
-              豊富な経験を活かし、メンズ・ユニセックスを中心に、
-              アイテム単位の企画・デザインにも対応します。
-            </p>
-
-            <div class="team-tags">
-              <span>メンズ</span>
-              <span>ユニセックス</span>
-              <span>企画・デザイン</span>
-            </div>
-          </div>
-        </details>
-
-        <!-- 02：パタンナー -->
-        <details class="team-field">
-          <summary>
-            <span class="team-number">02</span>
-            <span class="team-name">
-              パターン
-              <small>PATTERN MAKING</small>
-            </span>
-            <span class="team-plus" aria-hidden="true">＋</span>
-          </summary>
-
-          <div class="team-detail">
-            <p>
-              メンズ・レディースから機能性を求められる
-              アイテムまで幅広く対応。
-              仕様や着用感を踏まえ、
-              スピード感と丁寧さを大切に制作します。
-            </p>
-
-            <div class="team-tags">
-              <span>メンズ・レディース</span>
-              <span>機能性アイテム</span>
-              <span>パターン作成・修正</span>
-            </div>
-          </div>
-        </details>
-
-        <!-- 03：生産管理 -->
-        <details class="team-field">
-          <summary>
-            <span class="team-number">03</span>
-            <span class="team-name">
-              生産管理
-              <small>PRODUCTION MANAGEMENT</small>
-            </span>
-            <span class="team-plus" aria-hidden="true">＋</span>
-          </summary>
-
-          <div class="team-detail">
-            <p>
-              仕様や納期の確認、生産工程の進行管理などを担当。
-              デザインを製品にするための実務を支えます。
-            </p>
-
-            <div class="team-tags">
-              <span>仕様確認</span>
-              <span>生産進行</span>
-              <span>納期管理</span>
-            </div>
-          </div>
-        </details>
-
-        <!-- 04：プロカメラマン -->
-        <details class="team-field">
-          <summary>
-            <span class="team-number">04</span>
-            <span class="team-name">
-              商品撮影
-              <small>PHOTOGRAPHY</small>
-            </span>
-            <span class="team-plus" aria-hidden="true">＋</span>
-          </summary>
-
-          <div class="team-detail">
-            <p>
-              プロカメラマンが在籍。
-              メンズ・レディースの商品撮影や着用撮影に対応。
-              ブランドの企画・運営経験も活かし、
-              用途に合ったビジュアルを制作します。
-            </p>
-
-            <div class="team-tags">
-              <span>商品撮影</span>
-              <span>EC・販促撮影</span>
-              <span>ブランド企画・運営</span>
-            </div>
-          </div>
-        </details>
-
-        <!-- 05：PR・Web・広告運用 -->
-        <details class="team-field">
-          <summary>
-            <span class="team-number">05</span>
-            <span class="team-name">
-              PR・Web・広告運用
-              <small>PR / WEB / ADVERTISING</small>
-            </span>
-            <span class="team-plus" aria-hidden="true">＋</span>
-          </summary>
-
-          <div class="team-detail">
-            <p>
-              広告代理店・SaaS企業での実務経験を活かし、
-              SNS運用、Meta広告を含む広告の構築・運用、
-              ECサイトの制作・更新、
-              ブランドサイトデザインに対応。
-              アパレルブランドの企画経験も踏まえて、
-              ご依頼に応じたご提案を行います。
-            </p>
-
-            <div class="team-tags">
-              <span>SNS・PR</span>
-              <span>Meta広告</span>
-              <span>ECサイト制作・更新</span>
-              <span>ブランドサイトデザイン</span>
-            </div>
-          </div>
-        </details>
-
-      </div>
-    </div>
-  </section>
-
-   <!-- SECTION: editorial-block -->
-   <section class="editorial-block">
-    <div class="editorial-photo">
-     <img alt="生地や服の企画サンプル" loading="lazy" src="assets/work-odm.webp"/>
-    </div>
-    <div class="editorial-content">
-     <span class="eyebrow">
-      OUR APPROACH / 04
-     </span>
-     <h2>
-      企画・仕様に応じた、
-      <br/>
-      ものづくり。
-     </h2>
-     <p>
-      企画段階のご相談から、仕様が決まった商品の生産まで。ご希望のアイテムや数量、納期について、まずはご相談ください。
-     </p>
-     <a class="outline-link" href="company.html#production">
-      ODM / OEMについて
-      <span>
-       ↗
-      </span>
-     </a>
-    </div>
-   </section>
-   <!-- SECTION: feature-rental wrap -->
-   <section class="feature-rental wrap">
-    <div class="feature-intro">
-     <p class="eyebrow">
-      A SPACE FOR CREATIVITY / 05
-     </p>
-     <h2>
-      Rental Space
-     </h2>
-     <div class="feature-description">
-      <p>
-       千駄ヶ谷のレンタルスペース。撮影・展示会・POPUPの会場としてご利用いただけます。
-      </p>
-      <a class="inline-link" href="rental-space.html">
-       RENTAL SPACE を見る
-       <span>
-        ↗
-       </span>
-      </a>
-     </div>
-    </div>
-    <a class="feature-wide image-zoom" href="rental-space.html">
-     <img alt="レンタルスペース全景" loading="lazy" src="assets/rental-hero.webp"/>
-     <span class="feature-badge">
-      SENDAGAYA / TOKYO
-     </span>
+  <!-- SECTION: service-section -->
+<!-- 新サービス紹介：旧 service-section 全体と置き換え -->
+<section class="days-services" id="services">
+  <div class="wrap">
+    <div class="days-service-group">
+      <p class="eyebrow">01 / APPAREL PRODUCTION</p>
+      <h3 class="days-group-title">ものづくり、デイズの原点。</h3>
+      <p class="days-group-desc">デザイナー・パタンナー・生産管理が連携。企画・仕様の確認からサンプル制作、量産、納期調整まで、アイデアを製品にするための実務を支えます。</p>
+      <div class="days-work-grid">
+    <a class="days-work-card" href="contact.html?type=odm#inquiry-form">
+      <div class="days-work-image"><img src="assets/days-service-bag-oem.webp" alt="バッグOEMの紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>01 / BAG OEM</span><span aria-hidden="true">↗</span></div>
+      <h3>バッグOEM</h3><p>仕様・素材・デザインに応じた、バッグの製品化と生産についてご相談いただけます。</p>
     </a>
-    <div class="feature-footnote">
-     <span>
-      RENTAL SPACE
-     </span>
-     <span>
-      撮影 ／ 展示会 ／ POPUP
-     </span>
+    <a class="days-work-card" href="contact.html?type=odm#inquiry-form">
+      <div class="days-work-image"><img src="assets/days-service-apparel-odm.webp" alt="洋服ODMの紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>02 / APPAREL ODM</span><span aria-hidden="true">↗</span></div>
+      <h3>洋服ODM</h3><p>コンセプトからデザイン・素材・仕様をご提案。企画段階から製品化をサポートします。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=odm#inquiry-form">
+      <div class="days-work-image"><img src="assets/days-service-apparel-oem.webp" alt="洋服OEMの紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>03 / APPAREL OEM</span><span aria-hidden="true">↗</span></div>
+      <h3>洋服OEM</h3><p>ご希望の仕様をもとに、サンプル制作から量産まで。数量や納期に応じてご相談いただけます。</p>
+    </a>
+      </div>
+      <div class="days-service-note"><strong>初めてブランドを立ち上げる個人のお客様も歓迎。</strong><p>企画が固まっていない段階でも、数量・ご予算・納期に応じてご相談を承ります。</p></div>
     </div>
-   </section>
+    <div class="days-service-group days-specialists">
+      <p class="eyebrow">02 / SPECIALIST SERVICES</p>
+      <h3 class="days-group-title">専門スタッフに、必要な仕事だけ。</h3>
+      <p class="days-group-desc">OEM・ODMのご依頼がなくても、各業務を個別にお引き受けします。</p>
+      <div class="days-work-grid">
+    <a class="days-work-card" href="contact.html?type=design#inquiry-form">
+      <div class="days-work-image days-contained"><img src="assets/days-service-design-1120.png" alt="透かし入りのアパレルデザイン画" loading="lazy" width="1252" height="648"></div>
+      <div class="days-work-meta"><span>01 / DESIGN</span><span aria-hidden="true">↗</span></div>
+      <h3>デザイン</h3><p>複数のアパレルブランドでのデザイン経験を活かし、商品企画・デザイン画・素材やカラーをご提案。メンズ・ユニセックスを得意とし、レディースにも対応します。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=design#inquiry-form">
+      <div class="days-work-image days-contained"><img src="assets/days-service-pattern.webp" alt="パターンの紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>02 / PATTERN MAKING</span><span aria-hidden="true">↗</span></div>
+      <h3>パターン</h3><p>メンズ・レディース・ユニセックス、機能性アイテムまで。仕様や着用感を踏まえ、スピーディかつ丁寧にパターン制作・修正を行います。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=photo#inquiry-form">
+      <div class="days-work-image days-contained"><img src="assets/days-service-photo-combined-1120.png" alt="着用撮影とバッグの商品撮影をまとめたビジュアル" loading="lazy" width="1490" height="1064"></div>
+      <div class="days-work-meta"><span>03 / PHOTOGRAPHY</span><span aria-hidden="true">↗</span></div>
+      <h3>商品・着用撮影</h3><p>プロカメラマンが在籍。メンズ・レディースの商品・着用撮影、EC・ルック・販促写真に対応。ブランド企画・運営の経験も活かし、用途に合ったビジュアルを制作します。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=pr#inquiry-form">
+      <div class="days-work-image"><img src="assets/days-service-pr.webp" alt="PR・SNS・広告運用の紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>04 / PR / SNS / ADVERTISING</span><span aria-hidden="true">↗</span></div>
+      <h3>PR・SNS・広告運用</h3><p>広告代理店・SaaS企業での実務経験を活かし、SNSの企画・運用、コンテンツ制作、Meta広告を含む広告の構築・運用に対応します。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=web#inquiry-form">
+      <div class="days-work-image days-contained"><img src="assets/days-service-web.webp" alt="EC・Web制作の紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>05 / EC / WEB DESIGN</span><span aria-hidden="true">↗</span></div>
+      <h3>EC・Web制作</h3><p>ECサイトの制作・更新、ブランドサイトのデザイン・構築、運用支援。アパレルブランドの企画経験を踏まえ、商品の見せ方や運用も考慮してご提案します。</p>
+    </a>
+    <a class="days-work-card" href="contact.html?type=vmd#inquiry-form">
+      <div class="days-work-image"><img src="assets/days-service-vmd.webp" alt="VMD・売場演出の紹介イメージ" loading="lazy"></div>
+      <div class="days-work-meta"><span>06 / VISUAL MERCHANDISING</span><span aria-hidden="true">↗</span></div>
+      <h3>VMD・売場演出</h3><p>店舗・展示会・POPUPなど、ブランドや商品に合わせたディスプレイや売場の見せ方をご提案します。</p>
+    </a>
+      </div>
+    </div>
+    <!-- レンタルスペース：SPECIALIST SERVICES の直後 -->
+    <div class="days-rental-service" id="home-rental">
+      <a class="days-rental-image" href="rental-space.html">
+        <img src="assets/days-service-rental-exhibition.png" alt="展示会で使用したデイズのレンタルショールーム" loading="lazy">
+      </a>
+      <div class="days-rental-copy">
+        <p class="eyebrow">03 / RENTAL SPACE</p>
+        <h3>展示会にも、撮影にも。</h3>
+        <p>普段は私たちが、アパレルの企画や商談、撮影などに使用しているショールーム。展示会・POPUP・撮影スペースとしてもご利用いただけます。</p>
+        <p class="days-rental-facts">千駄ヶ谷駅 徒歩4分 / 約25坪<br>ハンガーラック・テーブル・試着室</p>
+        <div class="days-rental-links">
+          <a class="outline-link" href="rental-space.html">スペースの詳細を見る <span aria-hidden="true">↗</span></a>
+          <a class="outline-link" href="contact.html?type=rental#inquiry-form">ご利用の相談 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="days-brand-strip">
+      <div><p class="eyebrow">04 / BRAND MANAGEMENT</p><h3>ブランド運営も、私たちに。</h3><p>商品企画、EC、SNS、PRなど、単発の依頼から継続運用・ブランド運営の受託まで。複数のサービスを組み合わせてご相談いただけます。</p></div>
+      <a class="outline-link" href="contact.html?type=brand#inquiry-form">ブランド運営のご相談 <span>↗</span></a>
+    </div>
+  </div>
+</section>
+
    <!-- SECTION: feature-scarpetta -->
    <section class="feature-scarpetta">
     <div class="wrap scar-feature-grid">
@@ -648,7 +310,7 @@
      </div>
      <div class="scar-feature-copy">
       <p class="eyebrow">
-       ORIGINAL BRAND / 06
+       ORIGINAL BRAND / 03
       </p>
       <span class="small-num">
        A DIFFERENT WAY TO WEAR DENIM
@@ -680,7 +342,7 @@
           LET'S WORK TOGETHER
         </p>
         <h2>
-          服にまつわること、<br>
+          必要なところから、<br>
           まずはご相談ください。
         </h2>
       </div>
