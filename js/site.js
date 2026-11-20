@@ -189,15 +189,18 @@ document.querySelectorAll('.current-year').forEach((element) => {
     window.location.search
   ).get('type');
 
-  const inquiryTypes = {
-    odm: 'ODM・OEM',
-    design: 'デザイン・パターン',
-    photo: '商品撮影',
-    pr: 'PR・広告運用',
-    web: 'EC・Web制作',
-    brand: 'ブランド運営の受託',
-    rental: 'レンタルスペース'
-  };
+  
+const inquiryTypes = {
+  odm: 'ODM・OEM',
+  design: 'デザイン・パターン',
+  photo: '商品撮影',
+  pr: 'PR・広告運用',
+  web: 'EC・Web制作',
+  vmd: 'VMD・売場演出',
+  brand: 'ブランド運営の受託',
+  rental: 'レンタルスペース'
+};
+
 
   if (inquiryTypes[preselectedType]) {
     category.value = inquiryTypes[preselectedType];
