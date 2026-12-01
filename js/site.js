@@ -264,11 +264,25 @@ const inquiryTypes = {
         result.status === 'success'
       );
 
-      if (!accepted) throw new Error('No positive confirmation from GAS');
+      
+if (!accepted) throw new Error('No positive confirmation from GAS');
 
-      form.reset();
-      updateCategoryFields();
-      setFeedback('送信を受け付けました。お問い合わせありがとうございます。', 'success');
+  form.reset();
+  updateCategoryFields();
+  setFeedback('送信を受け付けました。お問い合わせありがとうございます。', 'success');
+
+  // Meta広告：レンタルスペース問い合わせ完了計測
+  if (payload.get('inquiry_type') === 'レンタルスペース') {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'rental_contact_complete'
+      });
+    } catch (trackingError) {
+      console.warn('Lead tracking failed', trackingError);
+    }
+  }
+
     } catch (error) {
       // Some GAS deployments accept a POST but block browsers from reading
       // the cross-origin response. Don't claim a confirmed delivery in that case.
