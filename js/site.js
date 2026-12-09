@@ -181,7 +181,7 @@ document.querySelectorAll('.current-year').forEach((element) => {
    *
    * A standalone GitHub Pages site cannot send email by itself.
    */
-  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxX4Xn9JtTZb_Fur8LC-pcVCU7JmxHCjpJeTsPiPDoMK9fWL_vrKnqbxgdBgSix-SX1xQ/exec';
+  const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwTYpev7640qhrrKxA6O7iAWcTfdhBl5BSo5aCzQbpZMpzqXydbZpXG3ugYEWV4GKw/exec';
 
   // Choose the category automatically when arriving from an inquiry link.
   
